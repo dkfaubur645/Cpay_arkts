@@ -1,0 +1,13 @@
+{
+  "src": [
+    "pages/SplashPage",
+    "pages/MainPage",
+    "pages/QrcodePage",
+    "pages/SettingPage",
+    "pages/NoticePage",
+    "pages/noticeView/NoticeDetails",
+    "pages/StoreAppPage",
+    "pages/musicView/MusicPage",
+    "pages/MusicPageLoading"
+  ]
+}

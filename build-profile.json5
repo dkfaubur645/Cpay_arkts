@@ -1,0 +1,54 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "storePassword": "0000001B91B6A1F3C14821A5D6DD48042353A7E9C215DC8021456F7FCFF53AC090B60904C42FB90AF75778",
+          "certpath": "D:/project/Cpay/cpaycer/cpay.cer",
+          "keyAlias": "cpay",
+          "keyPassword": "0000001B0732AD86334FA3DB772D49209F9EC5B0A3D92D6F159ADE5C23F5A37C5015178AA4EF991846D10D",
+          "profile": "D:/project/Cpay/cpaycer/cpay_debugDebug.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "D:/project/Cpay/cpaycer/cpay.p12"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

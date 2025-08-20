@@ -1,0 +1,42 @@
+export class DeviceModel{
+  deviceType:string;
+  manufacture:string;
+  brand:string;
+  marketName:string;
+  productSeries:string;
+  productModel:string;
+  serial:string;
+  bootloaderVersion:string;
+  abiList:string;
+  displayVersion:string;
+  uuid:string;
+  odid:string;
+
+  constructor(
+    deviceType:string,
+  manufacture:string,
+  brand:string,
+  marketName:string,
+  productSeries:string,
+  productModel:string,
+  serial:string,
+  bootloaderVersion:string,
+  abiList:string,
+  displayVersion:string,
+  uuid:string,
+  odid:string,
+  ) {
+    this.deviceType=deviceType;
+    this.manufacture=manufacture;
+    this.brand=brand;
+    this.marketName=marketName;
+    this.productSeries=productSeries;
+    this.productModel=productModel;
+    this.serial=serial;
+    this.bootloaderVersion=bootloaderVersion;
+    this.abiList=abiList;
+    this.displayVersion=displayVersion;
+    this.uuid=uuid;
+    this.odid=odid;
+  }
+}

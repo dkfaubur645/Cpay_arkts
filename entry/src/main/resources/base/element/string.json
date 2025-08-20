@@ -1,0 +1,846 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    }
+  ,{
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },{
+      "name": "EntryAbility_label",
+      "value": "C Pay man"
+    },
+    {
+      "name": "reason",
+      "value": "implement Bluetooth communication function"
+    },
+
+
+    {
+      "name": "mini_player_animation_home",
+      "value": "首页"
+    },
+    {
+      "name": "mini_player_animation_rank",
+      "value": "排行"
+    },
+    {
+      "name": "mini_player_animation_user",
+      "value": "我的"
+    },
+    {
+      "name": "mini_player_animation_full_size",
+      "value": "100%"
+    },
+    {
+      "name": "mini_player_animation_prompt_info",
+      "value": "仅用于UX展示"
+    },
+    {
+      "name": "mini_player_animation_song_name",
+      "value": "爱从未离开"
+    },
+    {
+      "name": "mini_player_animation_singer",
+      "value": "小碗你好"
+    },
+    {
+      "name": "mini_player_animation_response_region",
+      "value": "0%"
+    },
+    {
+      "name": "mini_player_animation_playback_duration",
+      "value": "02:15"
+    },
+    {
+      "name": "mini_player_animation_total_playback_duration",
+      "value": "02:30"
+    },
+    {
+      "name": "mini_player_animation_slider_width",
+      "value": "80%"
+    },
+    {
+      "name": "mini_player_animation_row_width",
+      "value": "95%"
+    },
+    {
+      "name": "mini_player_animation_recommendation",
+      "value": "Music menu"
+    },
+    {
+      "name": "mini_player_animation_recommendation_music_sheet",
+      "value": "歌单推荐"
+    },
+    {
+      "name": "mini_player_animation_recommendation_exclusive",
+      "value": "专属推荐"
+    },
+    {
+      "name": "mini_player_animation_music_column_height",
+      "value": "60%"
+    },
+    {
+      "name": "mini_player_animation_music_common_height",
+      "value": "7%"
+    },
+    {
+      "name": "mini_player_animation_common_width",
+      "value": "90%"
+    },
+    {
+      "name": "mini_player_animation_big_image_height",
+      "value": "25%"
+    },
+    {
+      "name": "mini_player_animation_music_column_more",
+      "value": "更多"
+    },
+    {
+      "name": "mini_player_animation_search",
+      "value": "猜你喜欢-周周"
+    },
+    {
+      "name": "mini_player_animation_one_hundred_four_percent",
+      "value": "104%"
+    },
+
+
+    {
+      "name": "foldable_screen_cases_toast_todo_show",
+      "value": "todo_show"
+    },
+    {
+      "name": "foldable_screen_cases_music_ctrl_width",
+      "value": "90%"
+    },
+    {
+      "name": "login_page",
+      "value": "Login page"
+    },
+    {
+      "name": "login_more",
+      "value": "Log in to your account to use more services"
+    },
+    {
+      "name": "account",
+      "value": "Account"
+    },
+    {
+      "name": "password",
+      "value": "Password"
+    },
+    {
+      "name": "verify",
+      "value": "Verify"
+    },
+    {
+      "name": "qr_login",
+      "value": "QR Login >"
+    },
+    {
+      "name": "register_account",
+      "value": "Registering an Account"
+    },
+    {
+      "name": "forgot_password",
+      "value": "Forgot Password"
+    },
+    {
+      "name": "message_login",
+      "value": "SMS verification code login"
+    },
+    {
+      "name": "change_one",
+      "value": "Change One"
+    },
+    {
+      "name": "verify_input_placeholder",
+      "value": "Please enter the verification code"
+    },
+    {
+      "name": "verify_wrong_hints",
+      "value": "Incorrect verification code. Please try again"
+    },
+    {
+      "name": "verify_hints",
+      "value": "To protect your network security, please enter the verification code"
+    },
+    {
+      "name": "verify_ok",
+      "value": "OK"
+    },
+    {
+      "name": "success",
+      "value": "Verification success"
+    },
+    {
+      "name": "success_login_hints",
+      "value": "The login page is automatically displayed in 2 seconds"
+    },
+    {
+      "name": "my_love",
+      "value": "My favorite"
+    },
+    {
+      "name": "history_record",
+      "value": "History"
+    },
+    {
+      "name": "message",
+      "value": "Message"
+    },
+    {
+      "name": "shopping_cart",
+      "value": "Shopping cart"
+    },
+    {
+      "name": "my_goal",
+      "value": "My goal"
+    },
+    {
+      "name": "group",
+      "value": "Group"
+    },
+    {
+      "name": "favorites",
+      "value": "Favorites"
+    },
+    {
+      "name": "recycle_bin",
+      "value": "Recycle Bin"
+    },
+    {
+      "name": "home_top",
+      "value": "Rankings"
+    },
+    {
+      "name": "home_text_top",
+      "value": "XiaMen Station, we'll see you."
+    },
+    {
+      "name": "home_new",
+      "value": "New product launch"
+    },
+    {
+      "name": "home_text_new",
+      "value": "XiaMen Station, we'll see you."
+    },
+    {
+      "name": "home_brand",
+      "value": "Big-name flash shopping"
+    },
+    {
+      "name": "home_text_brand",
+      "value": "More Big Names"
+    },
+    {
+      "name": "home_found",
+      "value": "Discover the good stuff"
+    },
+    {
+      "name": "home_text_found",
+      "value": "XiaMen Station, we'll see you."
+    },
+    {
+      "name": "home_list",
+      "value": "List"
+    },
+    {
+      "name": "home_title",
+      "value": "Home"
+    },
+    {
+      "name":  "no_internet",
+      "value": "no_internet"
+    },
+    {
+      "name": "logout",
+      "value": "Logout"
+    },
+    {
+      "name": "mine",
+      "value": "Me"
+    },
+    {
+      "name": "location_permission",
+      "value": "Allow the app to obtain location information when running in the foreground during location scenarios"
+    },
+    {
+      "name": "fuzzy_location_permission",
+      "value": "Allow the app to obtain fuzzy device location information during location scenarios"
+    },
+    {
+      "name": "current_geocoded_location",
+      "value": "Current location inverse geocoding results: "
+    },
+    {
+      "name": "cache_geocoded_location",
+      "value": "Cached location inverse geocoding results: "
+    },
+    {
+      "name": "geocoded_location",
+      "value": "Inverse geocoding results"
+    },
+    {
+      "name": "get_cache_location",
+      "value": "Obtain Cached Location"
+    },
+    {
+      "name": "get_current_location",
+      "value": "Obtain Current Location"
+    },
+    {
+      "name": "continuous_positioning",
+      "value": "Continuous Location"
+    },
+    {
+      "name": "background_positioning",
+      "value": "Background Location"
+    },
+    {
+      "name": "language",
+      "value": "en"
+    },
+    {
+      "name": "location_background",
+      "value": "Allow the app to get location information in the background"
+    },
+    {
+      "name": "running_background",
+      "value": "Allows the app to perform long-running tasks in the background to get location information"
+    },
+    {
+      "name": "get_network_info",
+      "value": "Allows the app to get network connection information of the device"
+    },
+    {
+      "name": "location_switch",
+      "value": "The location switch is off, please check the location settings"
+    },
+    {
+      "name": "internet_switch",
+      "value": "The network is disconnected, please check the network settings"
+    },
+    {
+      "name": "wifi_bluetooth_switch",
+      "value": "WiFi or Bluetooth is off, please check the settings"
+    },
+    {
+      "name": "custom_tab_home",
+      "value": "Home"
+    },
+    {
+      "name": "custom_tab_news",
+      "value": "Task"
+    },
+    {
+      "name": "custom_tab_video",
+      "value": "Scan"
+    },
+    {
+      "name": "custom_tab_friend",
+      "value": "Message"
+    },
+    {
+      "name": "custom_tab_mine",
+      "value": "Me"
+    },
+    {
+      "name": "custom_tab_full_size",
+      "value": "100%"
+    },
+    {
+      "name": "custom_tab_scene_description",
+      "value": "功能介绍：Tab页签中间有一圈圆弧外轮廓效果，点击TabBar页签会改变图标显示，并有一小段动画效果"
+    },
+
+    {
+      "name": "slidetohideanddisplace_user_name",
+      "value": "蝙蝠侠"
+    },
+    {
+      "name": "slidetohideanddisplace_choose_identity",
+      "value": "选择身份"
+    },
+    {
+      "name": "slidetohideanddisplace_satisfaction",
+      "value": "满意度调查"
+    },
+    {
+      "name": "slidetohideanddisplace_vip",
+      "value": "VIP"
+    },
+    {
+      "name": "slidetohideanddisplace_member_services",
+      "value": "会员服务"
+    },
+    {
+      "name": "slidetohideanddisplace_description_slide",
+      "value": "上滑页面，用户头像逐渐缩小并移动到返回文字的后方，原本展示的手机号/选择身份/满意度调查的文本渐隐，顶部手机号文本渐显；下滑页面，用户头像逐渐放大并向下移动，顶部手机号文本渐隐，下方手机号/选择身份/满意度调查的文本渐显"
+    },
+    {
+      "name": "slidetohideanddisplace_payment",
+      "value": "待支付"
+    },
+    {
+      "name": "slidetohideanddisplace_receiving",
+      "value": "待收货"
+    },
+    {
+      "name": "slidetohideanddisplace_comments",
+      "value": "待评价"
+    },
+    {
+      "name": "slidetohideanddisplace_more",
+      "value": "更多"
+    },
+    {
+      "name": "slidetohideanddisplace_fans",
+      "value": "粉丝"
+    },
+    {
+      "name": "slidetohideanddisplace_favorites",
+      "value": "收藏"
+    },
+    {
+      "name": "slidetohideanddisplace_follow",
+      "value": "关注"
+    },
+    {
+      "name": "slidetohideanddisplace_history",
+      "value": "历史"
+    },
+    {
+      "name": "slidetohideanddisplace_focus_on_hot_topics",
+      "value": "聚焦热点"
+    },
+    {
+      "name": "slidetohideanddisplace_recommended_by_friends",
+      "value": "朋友推荐"
+    },
+    {
+      "name": "slidetohideanddisplace_news_directly_arrived",
+      "value": "新闻直通"
+    },
+    {
+      "name": "slidetohideanddisplace_photography_sharing",
+      "value": "摄影分享"
+    },
+    {
+      "name": "slidetohideanddisplace_width_of_elements_in_orders",
+      "value": "25%"
+    },
+    {
+      "name": "slidetohideanddisplace_width_of_elements_in_interaction",
+      "value": "25%"
+    },
+    {
+      "name": "slidetohideanddisplace_size_ninety_percent",
+      "value": "90%"
+    },
+    {
+      "name": "slidetohideanddisplace_size_full",
+      "value": "100%"
+    },
+    {
+      "name": "slidetohideanddisplace_size_one_hundred_and_twenty",
+      "value": "120%"
+    },
+    {
+      "name": "slidetohideanddisplace_member",
+      "value": "开通会员"
+    },
+    {
+      "name": "slidetohideanddisplace_get_off_your_purchases",
+      "value": "购物享首单立减"
+    },
+    {
+      "name": "slidetohideanddisplace_in_the_end",
+      "value": "到底了~"
+    },
+    {
+      "name": "slidetohideanddisplace_center_of_right",
+      "value": "权益中心"
+    },
+    {
+      "name": "slidetohideanddisplace_guess_your_like",
+      "value": "猜你喜欢"
+    },
+    {
+      "name": "slidetohideanddisplace_settings",
+      "value": "设置"
+    },
+    {
+      "name": "slidetohideanddisplace_customer_service",
+      "value": "客服"
+    },
+
+    {
+      "name": "listitem_overflow_full_size",
+      "value": "100%"
+    },
+    {
+      "name": "listitem_overflow_nickname",
+      "value": "请设置昵称"
+    },
+    {
+      "name": "listitem_overflow_signature",
+      "value": "这个人很懒，没有设置签名"
+    },
+    {
+      "name": "listitem_overflow_purse",
+      "value": "钱包"
+    },
+    {
+      "name": "listitem_overflow_gift_cards",
+      "value": "礼品卡"
+    },
+    {
+      "name": "listitem_overflow_credit_card",
+      "value": "信用卡"
+    },
+    {
+      "name": "listitem_overflow_payment",
+      "value": "缴费"
+    },
+    {
+      "name": "listitem_overflow_health",
+      "value": "医疗服务"
+    },
+    {
+      "name": "listitem_overflow_travel",
+      "value": "出行"
+    },
+    {
+      "name": "listitem_overflow_ticket",
+      "value": "电影演出"
+    },
+    {
+      "name": "listitem_overflow_favorite",
+      "value": "收藏"
+    },
+    {
+      "name": "listitem_overflow_settings",
+      "value": "设置"
+    },
+    {
+      "name": "listitem_overflow_about",
+      "value": "关于"
+    },
+    {
+      "name": "listitem_overflow_logout",
+      "value": "退出登录"
+    },
+    {
+      "name": "listitem_overflow_toast_no_edit",
+      "value": "编辑功能暂未开放"
+    },
+    {
+      "name": "listitem_overflow_toast_no_card",
+      "value": "未绑定银行卡"
+    },
+    {
+      "name": "listitem_overflow_toast_no_gift_cards",
+      "value": "没有礼品卡"
+    },
+    {
+      "name": "listitem_overflow_toast_no_credit_card",
+      "value": "没有信用卡"
+    },
+    {
+      "name": "listitem_overflow_toast_no_payment",
+      "value": "暂未开通缴费功能"
+    },
+    {
+      "name": "listitem_overflow_toast_no_health",
+      "value": "暂未开通医疗服务"
+    },
+    {
+      "name": "listitem_overflow_toast_no_travel",
+      "value": "暂未开通出行服务"
+    },
+    {
+      "name": "listitem_overflow_toast_no_ticket",
+      "value": "暂未开通电影演出服务"
+    },
+    {
+      "name": "listitem_overflow_toast_no_favorite",
+      "value": "没有收藏"
+    },
+    {
+      "name": "listitem_overflow_toast_no_settings",
+      "value": "无可设置的项目"
+    },
+    {
+      "name": "listitem_overflow_toast_about",
+      "value": "元素超出List区域案例"
+    },
+    {
+      "name": "pageflip_back_error_message",
+      "value": "请实现页面返回功能"
+    },
+
+    {
+      "name": "setting_title",
+      "value": "Setting"
+    },
+    {
+      "name": "setting_back",
+      "value": "<"
+    },
+    {
+      "name": "user_id",
+      "value": "用户ID"
+    },
+    {
+      "name": "user_name",
+      "value": "用户名称"
+    },
+    {
+      "name": "user_email",
+      "value": "用户邮箱"
+    },
+    {
+      "name": "privacy",
+      "value": "隐私条款"
+    },
+    {
+      "name": "rule",
+      "value": "条款"
+    },
+    {
+      "name": "about",
+      "value": "关于"
+    },
+    {
+      "name": "location",
+      "value": "位置"
+    },
+    {
+      "name": "gener",
+      "value": "性别"
+    },
+    {
+      "name": "store_info",
+      "value": "Store information"
+    },
+
+
+    {
+      "name": "publish_multimedia_updates_share",
+      "value": "分享"
+    },
+    {
+      "name": "publish_multimedia_updates_thumbs_up",
+      "value": "点赞"
+    },
+    {
+      "name": "publish_multimedia_updates_message",
+      "value": "评论"
+    },
+    {
+      "name": "publish_multimedia_updates_layout_100",
+      "value": "100%"
+    },
+    {
+      "name": "publish_multimedia_updates_jump_position_x",
+      "value": "50%"
+    },
+    {
+      "name": "publish_multimedia_updates_jump_position_y",
+      "value": "90%"
+    },
+    {
+      "name": "publish_multimedia_updates_jump_markAnchor_x",
+      "value": "50%"
+    },
+    {
+      "name": "publish_multimedia_updates_other_function",
+      "value": "仅演示，可自行实现业务功能"
+    },
+    {
+      "name": "image_comment_publish",
+      "value": "发布"
+    },
+    {
+      "name": "toolbarList_more",
+      "value": "more"
+    },
+    {
+      "name": "toolbarList_Message",
+      "value": "Message"
+    },
+    {
+      "name": "toolbarList_Super_Group",
+      "value": "Super Group"
+    },
+    {
+      "name": "toolbarList_discover",
+      "value": "Discover"
+    },
+    {
+      "name": "toolbarList_home",
+      "value": "Home"
+    },
+    {
+      "name": "publish_multimedia_updates_harmony_hei_ti",
+      "value": "HarmonyHeiTi"
+    },
+    {
+      "name": "publish_multimedia_updates_layout_94",
+      "value": "94%"
+    },
+    {
+      "name": "publish_multimedia_updates_following",
+      "value": "Following"
+    },
+    {
+      "name": "publish_multimedia_updates_for_you",
+      "value": "For You"
+    },
+    {
+      "name": "publish_multimedia_updates_layout_40",
+      "value": "40%"
+    },
+    {
+      "name": "publish_multimedia_updates_layout_30",
+      "value": "30%"
+    },
+    {
+      "name": "publish_multimedia_updates_live",
+      "value": "Live"
+    },
+    {
+      "name": "publish_multimedia_updates_review",
+      "value": "Review"
+    },
+    {
+      "name": "publish_multimedia_updates_video",
+      "value": "Video"
+    },
+    {
+      "name": "publish_multimedia_updates_photo",
+      "value": "Photo"
+    },
+    {
+      "name": "publish_multimedia_updates_post",
+      "value": "Post "
+    },
+    {
+      "name": "publish_multimedia_updates_input_comment",
+      "value": "请输入评论内容"
+    },
+    {
+      "name": "publish_multimedia_updates_input_video",
+      "value": "请选择视频"
+    },
+    {
+      "name": "publish_multimedia_updates_input_image",
+      "value": "请选择图片"
+    },
+
+    {
+      "name": "text_flow_color_evaluate",
+      "value": "用户评价 ({0})"
+    },
+    {
+      "name": "text_flow_color_ninety_nine_percent",
+      "value": "99%"
+    },
+    {
+      "name": "text_flow_color_praise",
+      "value": "好评 ＞ "
+    },
+    {
+      "name": "text_flow_publish",
+      "value": "发布"
+    },
+    {
+      "name": "text_flow_page_show",
+      "value": "page from package"
+    },
+    {
+      "name": "text_flow_percent_100",
+      "value": "100%"
+    },
+    {
+      "name": "text_flow_percent_30",
+      "value": "30%"
+    },
+    {
+      "name": "text_flow_percent_95",
+      "value": "95%"
+    },
+    {
+      "name": "text_flow_text_input_hint",
+      "value": "发表商品评价"
+    },
+    {
+      "name": "text_flow_reply",
+      "value": "回复 >"
+    },
+    {
+      "name": "text_flow_cur_user",
+      "value": "兔子不吃窝边草"
+    },
+    {
+      "name": "text_flow_prompt_text",
+      "value": "仅演示，可自行实现业务功能"
+    },
+    {
+      "name": "text_flow_time_place",
+      "value": "刚刚·杭州"
+    },
+    {
+      "name": "text_flow_time_place1",
+      "value": "昨天23:24·杭州"
+    },
+    {
+      "name": "text_flow_reply_success",
+      "value": "评论成功"
+    },
+    {
+      "name": "text_flow_row_width",
+      "value": "60%"
+    },
+    {
+      "name": "time_just_now",
+      "value": "now"
+    },
+
+    {
+      "name": "ske_load_failed",
+      "value": "网络加载失败"
+    },
+    {
+      "name": "ske_reload",
+      "value": "重新加载"
+    },
+    {
+      "name": "ske_to_view",
+      "value": "去浏览第一篇文章"
+    },
+    {
+      "name": "ske_photography_works",
+      "value": "摄影作品"
+    },
+    {
+      "name": "ske_natural_scenery",
+      "value": "自然风光"
+    },
+    {
+      "name": "ske_prompt_text",
+      "value": "仅演示，可自行实现业务功能"
+    },
+    {
+      "name": "notice",
+      "value": "Notice"
+    },
+    {
+      "name": "notice_details",
+      "value": "Notice Details"
+    }
+  ]
+}

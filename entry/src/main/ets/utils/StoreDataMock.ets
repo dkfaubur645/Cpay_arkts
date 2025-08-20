@@ -1,0 +1,68 @@
+import { storeInfo } from '../dataModel/StoreModel';
+
+
+export default  class StoreDataMock{
+
+  static readonly storeList: Array<storeInfo> = [
+    new storeInfo("Tealive（Pavilion KL）", "168 Jalan Bukit Bintang, Pavilion Kuala Lumpur", 3.1486, 60123456789, 101.7131, "奶茶", "8-18", "10:00-22:00", 1001),
+    new storeInfo("The Alley（Mid Valley）", "Mid Valley Megamall, Lingkaran Syed Putra", 3.1172, 60119887766, 101.6769, "果茶", "10-20", "10:00-22:00", 1002),
+    new storeInfo("Chagee（TRX）", "Tun Razak Exchange, Kuala Lumpur", 3.1441, 60136778899, 101.7214, "高端茶饮", "15-30", "10:00-22:00", 1003),
+    new storeInfo("Black Whale（Sunway Velocity）", "Lingkaran SV, Taman Maluri, Cheras", 3.1346, 60138889977, 101.7296, "奶盖茶", "9-19", "10:00-22:00", 1004),
+    new storeInfo("Xing Fu Tang（Lot 10）", "Lot 10, Jalan Sultan Ismail", 3.1455, 60127778866, 101.7103, "黑糖珍珠", "10-22", "10:00-22:00", 1005),
+    new storeInfo("Regiustea（MyTown）", "MyTown Shopping Centre, Jalan Cochrane", 3.1292, 60139998855, 101.7242, "水果茶", "12-25", "10:00-22:00", 1006),
+    new storeInfo("Tealive（Pavilion KL）", "168 Jalan Bukit Bintang, Pavilion Kuala Lumpur", 3.1486, 60123456789, 101.7131, "奶茶", "8-18", "10:00-22:00", 1001),
+    new storeInfo("The Alley（Mid Valley）", "Mid Valley Megamall, Lingkaran Syed Putra", 3.1172, 60119887766, 101.6769, "果茶", "10-20", "10:00-22:00", 1002),
+    new storeInfo("Chagee（TRX）", "Tun Razak Exchange, Kuala Lumpur", 3.1441, 60136778899, 101.7214, "高端茶饮", "15-30", "10:00-22:00", 1003),
+    new storeInfo("Black Whale（Sunway Velocity）", "Lingkaran SV, Taman Maluri, Cheras", 3.1346, 60138889977, 101.7296, "奶盖茶", "9-19", "10:00-22:00", 1004),
+    new storeInfo("Xing Fu Tang（Lot 10）", "Lot 10, Jalan Sultan Ismail", 3.1455, 60127778866, 101.7103, "黑糖珍珠", "10-22", "10:00-22:00", 1005),
+    new storeInfo("Regiustea（MyTown）", "MyTown Shopping Centre, Jalan Cochrane", 3.1292, 60139998855, 101.7242, "水果茶", "12-25", "10:00-22:00", 1006),
+    new storeInfo("KOI Thé（Berjaya Times Square）", "Berjaya Times Square, Imbi", 3.1410, 60125556677, 101.7098, "奶茶", "9-20", "10:00-22:00", 1007),
+    new storeInfo("Tiger Sugar（1 Utama）", "1 Utama Shopping Centre, Petaling Jaya", 3.1511, 60124445566, 101.6155, "黑糖奶", "11-21", "10:00-22:00", 1008),
+    new storeInfo("Chatime（Sunway Pyramid）", "Sunway Pyramid, Bandar Sunway", 3.0738, 60129998844, 101.6070, "珍珠奶茶", "10-18", "10:00-22:00", 1009),
+    new storeInfo("Gong Cha（IOI City Mall）", "IOI City Mall, Putrajaya", 2.9706, 60126667788, 101.7135, "鲜奶茶", "8-20", "10:00-22:00", 1010),
+    new storeInfo("Daboba（EkoCheras Mall）", "EkoCheras Mall, Cheras", 3.1089, 60127775544, 101.7390, "芝士奶盖", "13-24", "10:00-22:00", 1011),
+    new storeInfo("Yi Fang（Setapak Central）", "Setapak Central, Setapak", 3.1970, 60131112233, 101.7183, "水果茶", "10-23", "10:00-22:00", 1012),
+    new storeInfo("HEYTEA（Suria KLCC）", "Suria KLCC, Kuala Lumpur", 3.1578, 60134446655, 101.7121, "高端茶饮", "18-35", "10:00-22:00", 1013),
+    new storeInfo("BaWangChaJi（Cheras LeisureMall）", "Cheras LeisureMall, Cheras", 3.1101, 60136664422, 101.7355, "白茶", "12-28", "10:00-22:00", 1014),
+    new storeInfo("LiHO Tea（Avenue K）", "Avenue K, Jalan Ampang", 3.1600, 60135557766, 101.7128, "奶茶", "11-25", "10:00-22:00", 1015),
+    new storeInfo("Tealive Plus（Publika）", "Publika Shopping Gallery, Solaris Dutamas", 3.1703, 60137775533, 101.6652, "新式奶茶", "14-26", "10:00-22:00", 1016),
+    new storeInfo("Chicha San Chen（The Gardens）", "The Gardens Mall, Mid Valley City", 3.1183, 60134445522, 101.6762, "乌龙茶", "15-30", "10:00-22:00", 1017),
+    new storeInfo("Moge Tee（Ampang Point）", "Ampang Point Shopping Centre", 3.1590, 60136667744, 101.7525, "日式奶茶", "10-21", "10:00-22:00", 1018),
+    new storeInfo("Happy Lemon（Melawati Mall）", "Melawati Mall, Taman Melawati", 3.2101, 60139997711, 101.7500, "柠檬茶", "9-19", "10:00-22:00", 1019),
+    new storeInfo("Utopia（The Starling）", "The Starling Mall, Damansara Uptown", 3.1303, 60131118855, 101.6250, "小众茶饮", "10-23", "10:00-22:00", 1020),
+    new storeInfo("Don’t Yell at Me（Plaza Low Yat）", "Plaza Low Yat, Bukit Bintang", 3.1434, 60128887766, 101.7085, "艺术奶茶", "14-27", "10:00-22:00", 1021),
+    new storeInfo("Royaltea（Dpulze Cyberjaya）", "Dpulze Shopping Centre, Cyberjaya", 2.9264, 60123337755, 101.6604, "皇家茶", "11-24", "10:00-22:00", 1022),
+    new storeInfo("PlayMade（Paradigm Mall）", "Paradigm Mall, Petaling Jaya", 3.1039, 60125556611, 101.5947, "手作茶", "9-21", "10:00-22:00", 1023),
+    new storeInfo("Kurotaki Chabann（KL East Mall）", "KL East Mall, Taman Melati", 3.2266, 60128889911, 101.7411, "抹茶", "13-25", "10:00-22:00", 1024),
+    new storeInfo("Tea Amo（Sunway Giza）", "Sunway Giza Mall, Kota Damansara", 3.1544, 60124447700, 101.5928, "特色奶茶", "11-22", "10:00-22:00", 1025),
+    // 再继续生成 25 条
+    new storeInfo("ChaTraMue（KL Gateway）", "KL Gateway Mall, Bangsar South", 3.1178, 60125553322, 101.6640, "泰式奶茶", "12-26", "10:00-22:00", 1026),
+    new storeInfo("OneZo（Quill City Mall）", "Quill City Mall, Jalan Sultan Ismail", 3.1551, 60132223344, 101.6999, "手工珍珠", "10-19", "10:00-22:00", 1027),
+    new storeInfo("BubbleBee（Genting Highlands）", "SkyAvenue, Genting Highlands", 3.4215, 60138886633, 101.7932, "蜂蜜奶茶", "13-27", "10:00-22:00", 1028),
+    new storeInfo("Macu（Empire Shopping Gallery）", "Empire Shopping Gallery, Subang Jaya", 3.0730, 60139995522, 101.5857, "芝士水果茶", "14-29", "10:00-22:00", 1029),
+    new storeInfo("Yomie’s Rice x Yogurt（SOGO KL）", "SOGO KL, Jalan Tuanku Abdul Rahman", 3.1589, 60121118833, 101.6977, "酸奶奶茶", "10-20", "10:00-22:00", 1030),
+    new storeInfo("Hollin（The Curve）", "The Curve, Mutiara Damansara", 3.1455, 60135558877, 101.6091, "黄金珍珠", "11-24", "10:00-22:00", 1031),
+    new storeInfo("Tea Bubble（The Mines）", "The Mines Shopping Mall, Seri Kembangan", 3.0292, 60136661100, 101.7165, "传统奶茶", "10-22", "10:00-22:00", 1032),
+    new storeInfo("Gulu Gulu（AEON Bukit Tinggi）", "AEON Bukit Tinggi, Klang", 2.9933, 60138883300, 101.4467, "芝士茶", "13-25", "10:00-22:00", 1033),
+    new storeInfo("Shake Shake（Main Place Mall）", "Main Place Mall, USJ", 3.0469, 60127773344, 101.5811, "摇摇茶", "9-20", "10:00-22:00", 1034),
+    new storeInfo("Bubblelicious（KL Sentral）", "KL Sentral Station", 3.1345, 60123334411, 101.6869, "特调奶茶", "10-19", "10:00-22:00", 1035),
+    new storeInfo("CoolBlog（Central i-City）", "Central i-City, Shah Alam", 3.0648, 60132226600, 101.5254, "经济奶茶", "8-18", "10:00-22:00", 1036),
+    new storeInfo("Yubisaki（Atria Shopping Gallery）", "Atria Shopping Gallery, Damansara Jaya", 3.1327, 60129996622, 101.6211, "日式茶饮", "12-26", "10:00-22:00", 1037),
+    new storeInfo("Xing Cha（SkyPark One City）", "SkyPark One City, Subang Jaya", 3.0277, 60124442211, 101.6045, "清爽茶饮", "10-21", "10:00-22:00", 1038),
+    new storeInfo("TanCha（Cheras Trader Square）", "Cheras Trader Square", 3.0599, 60123335588, 101.7501, "创意茶", "9-22", "10:00-22:00", 1039),
+    new storeInfo("TeaNest（Subang Parade）", "Subang Parade, Subang Jaya", 3.0800, 60129991177, 101.5899, "舒压奶茶", "13-26", "10:00-22:00", 1040),
+    new storeInfo("Momo Tea（AEON Mall Seremban 2）", "AEON Mall, Seremban 2", 2.7032, 60138882299, 101.9245, "台湾奶茶", "10-23", "10:00-22:00", 1041),
+    new storeInfo("Milksha（The Sphere Bangsar）", "The Sphere, Bangsar South", 3.1156, 60121112266, 101.6658, "鲜奶茶", "11-20", "10:00-22:00", 1042),
+    new storeInfo("T4（The Intermark）", "The Intermark Mall, Jalan Tun Razak", 3.1570, 60135554411, 101.7188, "奶盖乌龙", "14-24", "10:00-22:00", 1043),
+    new storeInfo("Truedan（Pavilion Bukit Jalil）", "Pavilion Bukit Jalil", 3.0456, 60123338877, 101.6663, "台式原茶", "15-30", "10:00-22:00", 1044),
+    new storeInfo("Tea Do（Wangsa Walk）", "Wangsa Walk Mall, Wangsa Maju", 3.2050, 60138885544, 101.7433, "果汁茶", "11-22", "10:00-22:00", 1045),
+    new storeInfo("Heytea Mini（Nu Sentral）", "Nu Sentral Mall, Brickfields", 3.1341, 60136665577, 101.6860, "小杯茶饮", "10-18", "10:00-22:00", 1046),
+    new storeInfo("Banana Tea（Sunway Nexis）", "Sunway Nexis, Kota Damansara", 3.1541, 60127776688, 101.5932, "香蕉奶茶", "12-22", "10:00-22:00", 1047),
+    new storeInfo("Boba Bee（Citta Mall）", "Citta Mall, Ara Damansara", 3.1120, 60126660077, 101.5795, "蜂蜜奶盖", "13-23", "10:00-22:00", 1048),
+    new storeInfo("The Black Tea（Puchong IOI）", "IOI Mall Puchong", 3.0323, 60121116699, 101.6181, "黑茶", "10-20", "10:00-22:00", 1049),
+    new storeInfo("Cha Cha Go（Empire City）", "Empire City Mall, Damansara", 3.1583, 60138884400, 101.6012, "潮饮奶茶", "9-19", "10:00-22:00", 1050),
+
+  ];
+
+}
+
